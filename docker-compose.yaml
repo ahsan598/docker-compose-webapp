@@ -1,0 +1,18 @@
+services:
+  apache:
+    image: httpd:2.4-alpine
+    container_name: apache
+    ports:
+      - "8080:80"
+    volumes:
+      - ./apache-data:/usr/local/apache2/htdocs     # Bind mount for Apache content
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.20-alpine
+    container_name: nginx
+    ports:
+      - "8081:80"
+    volumes:
+      - ./nginx-data:/usr/share/nginx/html          # Bind mount for Nginx content
+    restart: unless-stopped

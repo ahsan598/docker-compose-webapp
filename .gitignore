@@ -1,0 +1,15 @@
+# ===== Docker & Git =====
+docker-data/
+*.pid
+*.img
+docker-compose.override.yml
+.git/
+.gitconfig
+
+# ===== IDEs =====
+.vscode/
+.idea/
+
+# ===== Logs =====
+*.log
+*.tmp
